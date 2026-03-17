@@ -1,0 +1,9 @@
+{
+  "name": "shore-reset",
+  "version": "1.0.0",
+  "description": "Shore Reset — Premium recovery studio landing page",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js"
+  }
+}

@@ -1,0 +1,993 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Shore Reset — San Diego's first 360° nervous system reset experience. A private biohacking-inspired recovery protocol combining heat therapy, grounding, and mental reset." />
+  <title>Shore Reset — Private Body & Mind Optimization | San Diego</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ░░░ PROGRESS BAR ░░░ -->
+  <div id="progress-bar"></div>
+
+  <!-- ═══════════════════════════════════════════════ -->
+  <!--  NAVIGATION                                     -->
+  <!-- ═══════════════════════════════════════════════ -->
+  <nav id="nav">
+    <div class="container nav-inner">
+      <a href="#hero" class="logo">SHORE <span>RESET</span></a>
+
+      <ul class="nav-links">
+        <li><a href="#what">Protocol</a></li>
+        <li><a href="#pricing">Sessions &amp; Pricing</a></li>
+        <li><a href="#science">Science</a></li>
+        <li><a href="#membership">Membership</a></li>
+      </ul>
+
+      <div class="lang-switcher" id="langSwitcher">
+        <button class="lang-btn active" data-lang="en">EN</button>
+        <button class="lang-btn" data-lang="es">ES</button>
+        <button class="lang-btn" data-lang="zh">中文</button>
+      </div>
+
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>
+        </svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/>
+        </svg>
+      </button>
+
+      <a href="#book" class="btn btn-primary nav-cta" data-i18n="nav_book">Book Your Reset</a>
+
+      <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <!-- Mobile menu -->
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#what">Protocol</a>
+      <a href="#pricing">Sessions &amp; Pricing</a>
+      <a href="#science">Science</a>
+      <a href="#membership">Membership</a>
+      <a href="#faq">FAQ</a>
+      <a href="#book" class="btn btn-primary">Book Your Reset →</a>
+    </div>
+  </nav>
+
+
+  <!-- ═══════════════════════════════════════════════ -->
+  <!--  1. HERO                                        -->
+  <!-- ═══════════════════════════════════════════════ -->
+  <section id="hero">
+    <div class="hero-bg">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+    </div>
+
+    <div class="hero-layout">
+      <!-- Left: text -->
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="hero-badge-dot"></span>
+          San Diego's First 360° Nervous System Reset
+        </div>
+
+        <h1>Reset Your <span class="accent">Nervous System.</span><br>Reclaim Your Edge.</h1>
+
+        <p class="hero-sub">
+          A private biohacking-inspired recovery experience designed to shift your body from chronic stress mode into deep cellular repair — in 60 minutes.
+        </p>
+
+        <div class="hero-ctas">
+          <a href="#book" class="btn btn-primary btn-lg">Book Your Reset &rarr;</a>
+          <a href="#pricing" class="btn btn-ghost btn-lg">Explore the Experience</a>
+        </div>
+
+        <div class="hero-offer">
+          <span class="offer-chip">NEW CLIENTS</span>
+          $20 OFF your first 360° Shore Reset Experience
+        </div>
+      </div>
+
+      <!-- Right: session preview card -->
+      <div class="hero-session-card">
+        <div class="hsc-header">
+          <span class="hsc-label">Session Preview</span>
+          <span class="hsc-badge">360° Protocol</span>
+        </div>
+
+        <div class="hsc-steps">
+          <div class="hsc-step">
+            <div class="hsc-step-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2c0 5.5-5 8.5-5 13a5 5 0 0010 0c0-4.5-5-7.5-5-13z"/>
+              </svg>
+            </div>
+            <div class="hsc-step-info">
+              <div class="hsc-step-name">Heat Recovery</div>
+              <div class="hsc-step-dur">20 min · Muscle release</div>
+            </div>
+            <span class="hsc-step-check">✓</span>
+          </div>
+
+          <div class="hsc-step">
+            <div class="hsc-step-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="2,12 6,12 9,5 13,19 16,12 20,12"/>
+              </svg>
+            </div>
+            <div class="hsc-step-info">
+              <div class="hsc-step-name">Grounding Session</div>
+              <div class="hsc-step-dur">20 min · Vagus nerve reset</div>
+            </div>
+            <span class="hsc-step-check">✓</span>
+          </div>
+
+          <div class="hsc-step">
+            <div class="hsc-step-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="3"/>
+                <path d="M12 2v2M12 20v2M2 12h2M20 12h2"/>
+              </svg>
+            </div>
+            <div class="hsc-step-info">
+              <div class="hsc-step-name">Mental Reset</div>
+              <div class="hsc-step-dur">30 min · Alpha &amp; theta states</div>
+            </div>
+            <span class="hsc-step-check">✓</span>
+          </div>
+        </div>
+
+        <div class="hsc-footer">
+          <div class="hsc-total">
+            <span class="hsc-total-label">Full Protocol</span>
+            <span class="hsc-price">$120 <span class="hsc-price-dur">/ 60 min</span></span>
+          </div>
+          <div class="hsc-new-price">
+            <span class="hsc-new-badge">New Clients</span>
+            First session — only $100
+          </div>
+          <a href="#book" class="btn btn-primary" style="width:100%; margin-top:4px;">Reserve Your Session &rarr;</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-stats">
+      <div class="hero-stats-inner container">
+        <div class="stat-item">
+          <div class="stat-number"><span data-count="3">3</span></div>
+          <div class="stat-label">Recovery Systems</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number"><span data-count="60">60</span><span class="stat-unit"> min</span></div>
+          <div class="stat-label">Full Reset Protocol</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number"><span data-count="100">100</span><span class="stat-unit">%</span></div>
+          <div class="stat-label">Private Experience</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number"><span data-count="1">1</span></div>
+          <div class="stat-label">Studio in San Diego</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════ -->
+  <!--  2. WHAT SHORE RESET IS                         -->
+  <!-- ═══════════════════════════════════════════════ -->
+  <section id="what" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="overline">The Protocol</span>
+        <h2>Three Systems.<br>One Complete Reset.</h2>
+        <p>Shore Reset combines three targeted recovery environments into a single guided protocol — engineered to work together, not in isolation.</p>
+      </div>
+
+      <div class="cards-grid-3">
+        <!-- Heat -->
+        <div class="card card-protocol reveal">
+          <div class="card-img">
+            <div class="img-placeholder" data-label="Heat Recovery Room"></div>
+          </div>
+          <div class="protocol-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2c0 5.5-5 8.5-5 13a5 5 0 0010 0c0-4.5-5-7.5-5-13z"/>
+              <path d="M12 9c0 3.5-3 4.5-3 7a3 3 0 006 0c0-2.5-3-3.5-3-7z"/>
+            </svg>
+          </div>
+          <h3>Heat Recovery</h3>
+          <p>Targeted heat therapy designed to relax deep muscle tissue, improve blood circulation, and prime the body's natural recovery response.</p>
+          <div class="card-duration">20 minutes · $55</div>
+        </div>
+
+        <!-- Grounding -->
+        <div class="card card-protocol reveal">
+          <div class="card-img">
+            <div class="img-placeholder" data-label="Grounding Room"></div>
+          </div>
+          <div class="protocol-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="2,12 6,12 9,5 13,19 16,12 20,12"/>
+            </svg>
+          </div>
+          <h3>Grounding Session</h3>
+          <p>A calming cellular stimulation session designed to activate sensory pathways, support vagus nerve response and restore energetic balance.</p>
+          <div class="card-duration">20 minutes · $50</div>
+        </div>
+
+        <!-- Mind -->
+        <div class="card card-protocol reveal">
+          <div class="card-img">
+            <div class="img-placeholder" data-label="Mental Reset Pod"></div>
+          </div>
+          <div class="protocol-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="3"/>
+              <path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>
+            </svg>
+          </div>
+          <h3>Mental Reset</h3>
+          <p>A guided neurological recovery experience designed to quiet the mind, reduce cortisol and transition the brain toward alpha and theta states.</p>
+          <div class="card-duration">30 minutes · $50</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════ -->
+  <!--  3. WHY IT'S DIFFERENT                          -->
+  <!-- ═══════════════════════════════════════════════ -->
+  <section id="different" class="section section-alt">
+    <div class="container">
+      <div class="different-layout">
+        <div class="different-left">
+          <div class="section-header reveal">
+            <span class="overline">Why Shore Reset</span>
+            <h2>The First Structured 360° Recovery Experience in San Diego.</h2>
+            <p class="large-text">Most wellness centers offer individual services. Shore Reset delivers a <em>guided recovery sequence</em> engineered to work on three human systems simultaneously — body, cells, and nervous system.</p>
+          </div>
+
+          <div class="comparison reveal">
+            <div class="comparison-col col-other">
+              <h4>Traditional Studios</h4>
+              <ul>
+                <li>Individual, disconnected sessions</li>
+                <li>Generic service menus</li>
+                <li>No guided protocol sequence</li>
+                <li>Shared or semi-private spaces</li>
+                <li>No nervous system focus</li>
+                <li>Reactive, not structured</li>
+              </ul>
+            </div>
+            <div class="comparison-col col-shore">
+              <h4>Shore Reset</h4>
+              <ul>
+                <li>Structured 360° recovery protocol</li>
+                <li>Science-informed sequencing</li>
+                <li>Guided nervous system reset</li>
+                <li>100% private experience</li>
+                <li>Targets body + cells + brain</li>
+                <li>Proactive performance recovery</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="different-visual reveal">
+          <div class="diff-stat-card">
+            <div class="diff-stat-num">3</div>
+            <div class="diff-stat-text">
+              <h5>Systems Targeted Simultaneously</h5>
+              <p>Physical body, cellular energy, and nervous system — all in one session.</p>
+            </div>
+          </div>
+          <div class="diff-stat-card">
+            <div class="diff-stat-num">#1</div>
+            <div class="diff-stat-text">
+              <h5>Only Guided Protocol in San Diego</h5>
+              <p>No other studio integrates these modalities into a structured recovery flow.</p>
+            </div>
+          </div>
+          <div class="diff-stat-card">
+            <div class="diff-stat-num">60</div>
+            <div class="diff-stat-text">
+              <h5>Minutes to a Full Reset</h5>
+              <p>A complete nervous system shift in a single, efficient guided session.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════ -->
+  <!--  4. SESSIONS & PRICING                          -->
+  <!-- ═══════════════════════════════════════════════ -->
+  <section id="pricing" class="section section-alt">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="overline">Sessions &amp; Pricing</span>
+        <h2>Choose Your Reset</h2>
+        <p>Individual sessions, curated combinations, or the complete 360° experience. Every session includes robes, towels, tea, and your private wellness space.</p>
+      </div>
+
+      <!-- Signature featured card -->
+      <div class="signature-card reveal" style="margin-bottom: 60px;">
+        <span class="sig-top-badge">Most Complete</span>
+
+        <div class="sig-content">
+          <div class="sig-info">
+            <span class="savings-badge" style="margin-bottom:12px;">Save $35 vs individual sessions</span>
+            <h3>360° Shore Reset</h3>
+            <p>The complete Shore Reset protocol — three private recovery environments in a guided sequence designed to shift your nervous system from chronic stress into deep cellular repair.</p>
+
+            <p style="margin-top: -4px; font-size: 0.9rem; color: var(--silver-400);">Everything included in every session:</p>
+
+            <ul class="includes-grid" style="margin-top: 14px;">
+              <li>Heat Recovery (20 min)</li>
+              <li>Grounding Session (20 min)</li>
+              <li>Mental Reset (30 min)</li>
+              <li>Fresh towel &amp; robe</li>
+              <li>Ambient aromatherapy</li>
+              <li>Herbal relaxation tea</li>
+              <li>Hydration station</li>
+              <li>Private wellness space</li>
+            </ul>
+          </div>
+
+          <div class="sig-pricing">
+            <div class="price-main">
+              <span class="price-amount">$120</span>
+              <span class="price-duration">60 minutes</span>
+            </div>
+
+            <div class="first-visit-note">
+              <span class="fv-badge">New Clients</span>
+              Save $20 — your first session is $100
+            </div>
+
+            <a href="#book" class="btn btn-primary btn-full btn-lg">Reserve Your Session &rarr;</a>
+
+            <p class="walk-in">Walk-ins welcome based on availability<br>Robes, towels &amp; changing area provided</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tabs -->
+      <div class="pricing-tabs reveal">
+        <button class="tab-btn active" data-tab="tab-individual">Individual</button>
+        <button class="tab-btn" data-tab="tab-combos">Combinations</button>
+        <button class="tab-btn" data-tab="tab-addons">Add-Ons</button>
+      </div>
+
+      <!-- Tab: Individual -->
+      <div class="tab-panel active" id="tab-individual">
+        <div class="pricing-grid">
+          <div class="price-card reveal">
+            <div class="protocol-icon" style="margin-bottom: 4px;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="width:24px;height:24px;color:var(--cyan)">
+                <path d="M12 2c0 5.5-5 8.5-5 13a5 5 0 0010 0c0-4.5-5-7.5-5-13z"/>
+              </svg>
+            </div>
+            <div class="pc-name">Heat Recovery Session</div>
+            <div class="pc-desc">Heat and comfort designed to relax muscles, release tension and improve circulation throughout the body.</div>
+            <div class="pc-bottom">
+              <div class="pc-price">$55</div>
+              <div class="pc-time">20 min</div>
+            </div>
+          </div>
+
+          <div class="price-card reveal">
+            <div class="protocol-icon" style="margin-bottom: 4px;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="width:24px;height:24px;color:var(--cyan)">
+                <polyline points="2,12 6,12 9,5 13,19 16,12 20,12"/>
+              </svg>
+            </div>
+            <div class="pc-name">Grounding Session</div>
+            <div class="pc-desc">A calming session designed to support deep relaxation, cellular rebalancing and vagus nerve activation.</div>
+            <div class="pc-bottom">
+              <div class="pc-price">$50</div>
+              <div class="pc-time">20 min</div>
+            </div>
+          </div>
+
+          <div class="price-card reveal">
+            <div class="protocol-icon" style="margin-bottom: 4px;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="width:24px;height:24px;color:var(--cyan)">
+                <circle cx="12" cy="12" r="3"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2"/>
+              </svg>
+            </div>
+            <div class="pc-name">Mental Reset Session</div>
+            <div class="pc-desc">A guided experience designed to calm the mind, reduce mental fatigue and restore focus and mental clarity.</div>
+            <div class="pc-bottom">
+              <div class="pc-price">$50</div>
+              <div class="pc-time">30 min</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tab: Combinations -->
+      <div class="tab-panel" id="tab-combos">
+        <div class="pricing-grid">
+          <div class="price-card reveal">
+            <span class="savings-badge">Save $15 vs individual</span>
+            <div class="pc-name">Heat + Grounding</div>
+            <div class="pc-desc">Relax muscle tissue with targeted heat, then ground the body with deep cellular stimulation. Ideal for physical recovery.</div>
+            <div class="pc-bottom">
+              <div class="pc-price">$90</div>
+              <div class="pc-time">40 min</div>
+            </div>
+          </div>
+
+          <div class="price-card reveal">
+            <span class="savings-badge">Save $10 vs individual</span>
+            <div class="pc-name">Grounding + Mental Reset</div>
+            <div class="pc-desc">Activate the body's sensory system, then guide the mind into deep rest. Ideal for stress and mental fatigue recovery.</div>
+            <div class="pc-bottom">
+              <div class="pc-price">$90</div>
+              <div class="pc-time">50 min</div>
+            </div>
+          </div>
+
+          <div class="price-card reveal">
+            <span class="savings-badge">Save $10 vs individual</span>
+            <div class="pc-name">Heat + Mental Reset</div>
+            <div class="pc-desc">Open the body with heat therapy, then transition into guided neurological recovery for a complete mind-body reset.</div>
+            <div class="pc-bottom">
+              <div class="pc-price">$95</div>
+              <div class="pc-time">50 min</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tab: Add-Ons -->
+      <div class="tab-panel" id="tab-addons">
+        <div class="addons-list">
+          <div class="addon-item reveal">
+            <span class="addon-name">Guided Stretch Session</span>
+            <span class="addon-price">+$15</span>
+          </div>
+          <div class="addon-item reveal">
+            <span class="addon-name">Session Time Extension</span>
+            <span class="addon-price">+$20</span>
+          </div>
+          <div class="addon-item reveal">
+            <span class="addon-name">Aromatherapy Cooling Towel</span>
+            <span class="addon-price">+$5</span>
+          </div>
+        </div>
+        <p style="text-align:center; margin-top: 28px; font-size: 0.88rem; color: var(--silver-500);">Add-ons can be requested when booking or at the studio.</p>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════ -->
+  <!--  6. SCIENCE                                     -->
+  <!-- ═══════════════════════════════════════════════ -->
+  <section id="science" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="overline">The Science</span>
+        <h2>How the Nervous System Reset Works</h2>
+      </div>
+
+      <div class="science-layout">
+        <div class="science-text reveal">
+          <p>Modern life keeps most people in a state of <strong style="color: var(--silver-200);">chronic sympathetic activation</strong> — the neurological stress state commonly known as "fight or flight."</p>
+
+          <p>This sustained state leads to elevated cortisol, systemic inflammation, impaired cellular recovery, mental fatigue and disrupted sleep. The body never fully repairs itself because it never fully stops.</p>
+
+          <p>The Shore Reset protocol is designed to do one thing: <em>shift your nervous system from sympathetic overdrive into parasympathetic mode</em> — the state of rest, repair and recovery.</p>
+
+          <p>When this neurological shift occurs, cortisol decreases, heart rate variability increases, muscles release chronic tension, and the brain begins transitioning from the elevated beta state into the calmer alpha and theta frequencies associated with deep rest and neurological recovery.</p>
+
+          <p>The protocol uses a <strong style="color: var(--silver-200);">specific sequence of environmental stimuli</strong> — heat, grounding, and guided sensory reset — each targeting a different system, all working together to guide the body into its natural repair state.</p>
+        </div>
+
+        <div class="state-diagram reveal">
+          <!-- Stress state -->
+          <div class="state-card state-bad">
+            <div class="state-card-header">
+              <div class="state-dot"></div>
+              <span class="state-label">Chronic State · Most People</span>
+            </div>
+            <h4>Sympathetic Overdrive</h4>
+            <div class="state-tags">
+              <span class="state-tag">Elevated cortisol</span>
+              <span class="state-tag">Inflammation</span>
+              <span class="state-tag">Poor recovery</span>
+              <span class="state-tag">Mental fatigue</span>
+              <span class="state-tag">Low HRV</span>
+              <span class="state-tag">Sleep disruption</span>
+            </div>
+          </div>
+
+          <!-- Arrow -->
+          <div class="state-arrow">Shore Reset Protocol</div>
+
+          <!-- Recovery state -->
+          <div class="state-card state-good">
+            <div class="state-card-header">
+              <div class="state-dot"></div>
+              <span class="state-label">Target State · After Reset</span>
+            </div>
+            <h4>Parasympathetic Activation</h4>
+            <div class="state-tags">
+              <span class="state-tag">Cortisol decrease</span>
+              <span class="state-tag">HRV increase</span>
+              <span class="state-tag">Muscle release</span>
+              <span class="state-tag">Mental clarity</span>
+              <span class="state-tag">Alpha &amp; theta waves</span>
+              <span class="state-tag">Cellular repair</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════ -->
+  <!--  7. INSIDE THE STUDIO                           -->
+  <!-- ═══════════════════════════════════════════════ -->
+  <section id="studio" class="section section-alt">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="overline">Inside the Studio</span>
+        <h2>A Space Built for Recovery</h2>
+        <p>Every detail of the Shore Reset environment is designed to support the protocol — private, calm, and completely focused on your restoration.</p>
+      </div>
+
+      <div class="gallery-grid reveal">
+        <div class="gallery-item gallery-item-large">
+          <div class="img-placeholder" data-label="Heat Recovery Room"></div>
+          <div class="gallery-overlay"><span>Heat Recovery Room</span></div>
+        </div>
+        <div class="gallery-side">
+          <div class="gallery-item">
+            <div class="img-placeholder" data-label="Mental Reset Pod"></div>
+            <div class="gallery-overlay"><span>Mental Reset Pod</span></div>
+          </div>
+          <div class="gallery-item">
+            <div class="img-placeholder" data-label="Grounding Chamber"></div>
+            <div class="gallery-overlay"><span>Grounding Chamber</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════ -->
+  <!--  8. MEMBERSHIPS                                 -->
+  <!-- ═══════════════════════════════════════════════ -->
+  <section id="membership" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="overline">Memberships</span>
+        <h2>Consistent Recovery.<br>Compounding Results.</h2>
+        <p>The body adapts to recovery the same way it adapts to training. The more consistent the protocol, the deeper the result. Choose your level.</p>
+      </div>
+
+      <div class="membership-grid">
+        <!-- Essential -->
+        <div class="membership-card reveal">
+          <div>
+            <div class="m-tier">Essential Reset</div>
+            <div class="m-name">Essential</div>
+          </div>
+          <div class="m-price">
+            <span class="m-amount">$99</span>
+            <span class="m-period">/month</span>
+          </div>
+          <div class="m-divider"></div>
+          <ul class="m-features">
+            <li>1 Signature 360° Experience per month</li>
+            <li>Discounted session rates</li>
+            <li>Priority booking access</li>
+            <li>10% off additional sessions</li>
+          </ul>
+          <a href="#book" class="btn btn-outline">Start Essential →</a>
+        </div>
+
+        <!-- Recovery (Featured) -->
+        <div class="membership-card featured reveal">
+          <div>
+            <div class="popular-badge">Most Popular</div>
+            <div class="m-tier">Recovery Member</div>
+            <div class="m-name">Recovery</div>
+          </div>
+          <div class="m-price">
+            <span class="m-amount">$179</span>
+            <span class="m-period">/month</span>
+          </div>
+          <div class="m-divider"></div>
+          <ul class="m-features">
+            <li>2 Signature 360° Experiences per month</li>
+            <li>Priority booking access</li>
+            <li>15% off additional sessions</li>
+            <li>Guided stretch session included</li>
+          </ul>
+          <a href="#book" class="btn btn-primary">Start Recovery →</a>
+        </div>
+
+        <!-- Elite -->
+        <div class="membership-card reveal">
+          <div>
+            <div class="m-tier">Elite Reset</div>
+            <div class="m-name">Elite</div>
+          </div>
+          <div class="m-price">
+            <span class="m-amount">$299</span>
+            <span class="m-period">/month</span>
+          </div>
+          <div class="m-divider"></div>
+          <ul class="m-features">
+            <li>4 Signature 360° Experiences per month</li>
+            <li>Priority booking access</li>
+            <li>20% off additional sessions</li>
+            <li>Guided stretch included every session</li>
+            <li>1 guest pass per month</li>
+          </ul>
+          <a href="#book" class="btn btn-outline">Start Elite →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════ -->
+  <!--  9. FIRST VISIT OFFER                           -->
+  <!-- ═══════════════════════════════════════════════ -->
+  <section id="offer">
+    <div class="container">
+      <div class="offer-content">
+        <span class="overline">First Visit</span>
+        <div class="offer-amount">$20</div>
+        <div class="offer-subtitle">Off Your First Reset</div>
+        <p class="offer-sub">New clients receive $20 off the 360° Shore Reset Experience — the most complete introduction to the protocol.</p>
+        <a href="#book" class="btn btn-primary btn-lg">Claim Your Offer &rarr;</a>
+        <p style="font-size: 0.8rem; color: var(--silver-500);">Valid for first-time clients only · No code needed</p>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════ -->
+  <!--  10. TESTIMONIALS (Placeholder)                 -->
+  <!-- ═══════════════════════════════════════════════ -->
+  <section id="testimonials" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="overline">Results</span>
+        <h2>What Clients Are Saying</h2>
+        <p>Real experiences from clients who've made Shore Reset part of their recovery protocol.</p>
+      </div>
+
+      <div class="testimonial-grid">
+        <div class="testimonial-card reveal">
+          <div class="t-stars">★★★★★</div>
+          <p class="t-quote">"I've tried infrared saunas, cold plunges, and float therapy separately. Nothing compares to the way Shore Reset sequences everything together. After one session I slept better than I had in months."</p>
+          <div class="t-author">
+            <div class="t-name">— Marcus T.</div>
+            <div class="t-tag">San Diego, CA</div>
+          </div>
+        </div>
+
+        <div class="testimonial-card reveal">
+          <div class="t-stars">★★★★★</div>
+          <p class="t-quote">"As someone who trains six days a week, recovery is as important as the workout itself. Shore Reset is now a non-negotiable part of my week. The nervous system reset is real — you feel it."</p>
+          <div class="t-author">
+            <div class="t-name">— Jordan L.</div>
+            <div class="t-tag">San Diego, CA</div>
+          </div>
+        </div>
+
+        <div class="testimonial-card reveal">
+          <div class="t-stars">★★★★★</div>
+          <p class="t-quote">"I came in stressed and skeptical. I left completely calm, focused and clear. It's hard to describe what it feels like until you experience it. The private environment alone is worth it."</p>
+          <div class="t-author">
+            <div class="t-name">— Sarah K.</div>
+            <div class="t-tag">San Diego, CA</div>
+          </div>
+        </div>
+      </div>
+
+      <p class="t-placeholder-note">Testimonials will be replaced with verified client reviews.</p>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════ -->
+  <!--  11. FAQ                                        -->
+  <!-- ═══════════════════════════════════════════════ -->
+  <section id="faq" class="section section-alt">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="overline">FAQ</span>
+        <h2>Common Questions</h2>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-question">
+            What should I wear or bring to my session?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Comfortable clothing is ideal, but if you arrive without it — no problem. We provide spa robes, fresh towels, and a private changing area. You only need to bring yourself.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            Do I need to book in advance or can I walk in?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Walk-ins are welcome based on availability. We recommend booking in advance to guarantee your preferred time, especially for the 360° Experience. Members receive priority booking access.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            Is this the same as a traditional spa or sauna?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Shore Reset is not a traditional spa. It is a structured recovery protocol inspired by neuroscience, biohacking and performance science. The goal is not relaxation as entertainment — it is measurable nervous system recovery delivered through a specific guided sequence.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            How often should I come to see results?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Many clients feel a notable shift after a single session. For lasting nervous system regulation and recovery, we recommend 2–4 sessions per month. This is reflected in our membership tiers, which are designed around optimal recovery frequency.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            What is included in every session?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Every session includes a fresh towel, a comfortable robe, ambient aromatherapy, herbal relaxation tea, access to our hydration station, and a private wellness space. The entire environment is designed to feel premium, calm and free from distraction.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            Can I cancel or change my membership?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Yes. Memberships can be paused or cancelled at any time. There are no long-term commitments. We believe the experience should keep you coming back — not a contract.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════ -->
+  <!--  12. HOW TO BOOK                                -->
+  <!-- ═══════════════════════════════════════════════ -->
+  <section id="how-to-book" class="section section-alt">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="overline">Getting Started</span>
+        <h2>How to Book Your Reset</h2>
+        <p>Three simple steps. Walk-ins welcome, or reserve your time in advance — we make it easy.</p>
+      </div>
+
+      <div class="booking-steps">
+        <!-- Step 1 -->
+        <div class="booking-step reveal">
+          <div class="bstep-num">Step 01</div>
+          <div class="bstep-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="3" width="7" height="7" rx="1"/>
+              <rect x="14" y="3" width="7" height="7" rx="1"/>
+              <rect x="3" y="14" width="7" height="7" rx="1"/>
+              <path d="M14 17h7M17 14v7"/>
+            </svg>
+          </div>
+          <h4>Choose Your Session</h4>
+          <p>Pick an individual service, a combo, or the complete 360° Shore Reset Experience — the most effective way to start.</p>
+        </div>
+
+        <div class="booking-connector"></div>
+
+        <!-- Step 2 -->
+        <div class="booking-step reveal">
+          <div class="bstep-num">Step 02</div>
+          <div class="bstep-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 8.63 19.79 19.79 0 01.5 2.18 2 2 0 012.18 0h3c.45 0 .85.3.98.74.28 1.12.74 2.2 1.35 3.2a2 2 0 01-.45 2.11L5.91 7.91a16 16 0 006.18 6.18l.86-.86a2 2 0 012.11-.45c1 .62 2.08 1.07 3.2 1.35.44.13.74.53.74.99z"/>
+            </svg>
+          </div>
+          <h4>Book or Walk In</h4>
+          <p>Reserve by phone, email, or simply walk in. Members get priority scheduling — all are welcome.</p>
+          <div class="contact-chips">
+            <a href="tel:+14425680176" class="contact-chip">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 8.63 19.79 19.79 0 01.5 2.18 2 2 0 012.18 0h3c.45 0 .85.3.98.74.28 1.12.74 2.2 1.35 3.2a2 2 0 01-.45 2.11L5.91 7.91a16 16 0 006.18 6.18l.86-.86a2 2 0 012.11-.45c1 .62 2.08 1.07 3.2 1.35.44.13.74.53.74.99z"/>
+              </svg>
+              +1 (442) 568-0176
+            </a>
+            <a href="mailto:360neurorecoveryexpereince@gmail.com" class="contact-chip">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                <polyline points="22,6 12,13 2,6"/>
+              </svg>
+              360neurorecoveryexpereince@gmail.com
+            </a>
+          </div>
+        </div>
+
+        <div class="booking-connector"></div>
+
+        <!-- Step 3 -->
+        <div class="booking-step reveal">
+          <div class="bstep-num">Step 03</div>
+          <div class="bstep-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+            </svg>
+          </div>
+          <h4>Arrive &amp; Experience</h4>
+          <p>Show up as you are. Robe, towels, tea, and your private space are ready. Let the protocol do the rest.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════ -->
+  <!--  13. FINAL CTA                                  -->
+  <!-- ═══════════════════════════════════════════════ -->
+  <section id="book" class="section">
+    <div class="container">
+      <div class="cta-final-inner reveal">
+        <span class="overline">San Diego, California</span>
+        <h2>Your Nervous System<br>Deserves a Reset.</h2>
+        <p>Step away from stress. Step into recovery. Book your Shore Reset session today — new clients save $20.</p>
+        <div class="cta-buttons">
+          <a href="#" class="btn btn-primary btn-lg">Book Your Reset &rarr;</a>
+          <a href="#membership" class="btn btn-ghost btn-lg">View Memberships</a>
+        </div>
+        <p class="cta-subtext">Walk-ins welcome · Private experience · San Diego, CA</p>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════ -->
+  <!--  FOOTER                                         -->
+  <!-- ═══════════════════════════════════════════════ -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="footer-brand-logo">SHORE <span>RESET</span></span>
+          <p>San Diego's first structured 360° nervous system recovery experience. Biohacking-inspired. Performance-driven. Completely private.</p>
+        </div>
+
+        <div class="footer-col">
+          <h5>Experience</h5>
+          <ul>
+            <li><a href="#what">The Protocol</a></li>
+            <li><a href="#pricing">360° Session</a></li>
+            <li><a href="#pricing">Individual Sessions</a></li>
+            <li><a href="#pricing">Combinations</a></li>
+            <li><a href="#science">The Science</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h5>Membership</h5>
+          <ul>
+            <li><a href="#membership">Essential — $99/mo</a></li>
+            <li><a href="#membership">Recovery — $179/mo</a></li>
+            <li><a href="#membership">Elite — $299/mo</a></li>
+            <li><a href="#offer">New Client Offer</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h5>Visit</h5>
+          <div class="footer-placeholder">
+            [Studio Address]<br>
+            San Diego, CA<br><br>
+            <a href="tel:+14425680176" style="color:inherit;">+1 (442) 568-0176</a><br>
+            <a href="mailto:360neurorecoveryexpereince@gmail.com" style="color:inherit; word-break:break-all;">360neurorecoveryexpereince@gmail.com</a><br><br>
+            Hours:<br>
+            [Hours of Operation]
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2025 Shore Reset. All rights reserved. San Diego, California.</p>
+        <div style="display:flex; gap: 24px;">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms</a>
+          <a href="#book">Book Now</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile fixed booking bar -->
+  <div class="mobile-book-bar">
+    <a href="#book" class="btn btn-primary">Book Your Reset &rarr;</a>
+  </div>
+
+  <!-- ═══════════════════════════════════════════════ -->
+  <!--  BOOKING MODAL                                   -->
+  <!-- ═══════════════════════════════════════════════ -->
+  <div class="modal-overlay" id="bookingModal" role="dialog" aria-modal="true">
+    <div class="modal-content">
+      <button class="modal-close" id="modalClose" aria-label="Close">&#x2715;</button>
+
+      <div class="modal-header">
+        <h3 class="modal-title">Book Your Reset</h3>
+        <p class="modal-sub">Select your preferred date, time, and guide</p>
+      </div>
+
+      <div class="modal-body">
+        <!-- Date -->
+        <div class="modal-section">
+          <span class="modal-label" data-for="date">Select Date</span>
+          <div class="calendar" id="calendar"></div>
+        </div>
+
+        <div class="modal-row">
+          <!-- Time -->
+          <div class="modal-section">
+            <span class="modal-label" data-for="time">Select Time</span>
+            <div class="time-slots" id="timeSlots"></div>
+          </div>
+
+          <!-- Professional -->
+          <div class="modal-section">
+            <span class="modal-label" data-for="pro">Select Your Guide</span>
+            <div class="pro-cards" id="proCards"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <div class="modal-summary" id="modalSummary"></div>
+        <button class="btn btn-primary modal-submit" id="modalSubmit" disabled>Confirm Booking &rarr;</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>

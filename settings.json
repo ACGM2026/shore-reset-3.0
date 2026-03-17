@@ -1,0 +1,9 @@
+{
+  "liveServer.settings.port": 3000,
+  "liveServer.settings.donotShowInfoMsg": true,
+  "editor.formatOnSave": true,
+  "files.associations": {
+    "*.html": "html",
+    "*.css": "css"
+  }
+}
